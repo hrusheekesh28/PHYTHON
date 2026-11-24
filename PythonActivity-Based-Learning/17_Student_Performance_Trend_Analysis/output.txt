@@ -1,0 +1,52 @@
+=================================================================
+  CASE STUDY 17: STUDENT PERFORMANCE TREND ANALYSIS
+=================================================================
+*****************************************************************
+
+Student: Aarav Sharma
+-----------------------------------------------------------------
+Mathematics: [45, 62, 78]  Avg: 61  IMPROVING (+33)
+Physics: [70, 72, 75]  Avg: 72  IMPROVING (+5)
+Chemistry: [55, 60, 58]  Avg: 57  IMPROVING (+3)
+-----------------------------------------------------------------
+Overall average: 63%
+Improving subjects: 3   Declining: 0
+Consistently weak subjects: None
+Classification: Good
+
+Student: Priya Patel
+-----------------------------------------------------------------
+Mathematics: [38, 35, 40]  Avg: 37  IMPROVING (+2)  [WEAK]
+Physics: [42, 45, 44]  Avg: 43  IMPROVING (+2)
+Chemistry: [70, 75, 80]  Avg: 75  IMPROVING (+10)
+-----------------------------------------------------------------
+Overall average: 52%
+Improving subjects: 3   Declining: 0
+Consistently weak subjects: Mathematics
+Classification: Needs Improvement
+
+Student: Rohan Reddy
+-----------------------------------------------------------------
+Mathematics: [85, 88, 92]  Avg: 88  IMPROVING (+7)
+Physics: [80, 82, 85]  Avg: 82  IMPROVING (+5)
+Chemistry: [78, 80, 83]  Avg: 80  IMPROVING (+5)
+-----------------------------------------------------------------
+Overall average: 83%
+Improving subjects: 3   Declining: 0
+Consistently weak subjects: None
+Classification: Excellent
+
+Student: Sneha Iyer
+-----------------------------------------------------------------
+Mathematics: [30, 32, 28]  Avg: 30  DECLINING (-2)  [WEAK]
+Physics: [35, 33, 30]  Avg: 32  DECLINING (-5)  [WEAK]
+Chemistry: [40, 38, 42]  Avg: 40  IMPROVING (+2)
+-----------------------------------------------------------------
+Overall average: 34%
+Improving subjects: 1   Declining: 2
+Consistently weak subjects: Mathematics, Physics
+Classification: At Risk - Intervention Required
+
+=================================================================
+  END OF CASE STUDY 17
+=================================================================

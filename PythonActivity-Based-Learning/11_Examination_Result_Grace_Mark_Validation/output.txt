@@ -1,0 +1,71 @@
+=================================================================
+  CASE STUDY 11: EXAMINATION RESULT & GRACE-MARK VALIDATION
+=================================================================
+*****************************************************************
+
+Student: Aarav Sharma
+-----------------------------------------------------------------
+Mathematics: 38/100  Grace: +2  Final: 40  [PASS]
+Physics: 72/100  Grace: +0  Final: 72  [PASS]
+Chemistry: 65/100  Grace: +0  Final: 65  [PASS]
+English: 81/100  Grace: +0  Final: 81  [PASS]
+Computer Science: 90/100  Grace: +0  Final: 90  [PASS]
+-----------------------------------------------------------------
+Total: 348/500  (69%)
+Grace used: 2 marks in 1 subject(s)
+Grace subjects: Mathematics
+Result: PASS - First Class
+
+Student: Priya Patel
+-----------------------------------------------------------------
+Mathematics: 35/100  Grace: +5  Final: 40  [PASS]
+Physics: 36/100  Grace: +4  Final: 40  [PASS]
+Chemistry: 70/100  Grace: +0  Final: 70  [PASS]
+English: 55/100  Grace: +0  Final: 55  [PASS]
+Computer Science: 62/100  Grace: +0  Final: 62  [PASS]
+-----------------------------------------------------------------
+Total: 267/500  (53%)
+Grace used: 9 marks in 2 subject(s)
+Grace subjects: Mathematics, Physics
+Result: PASS - Second Class
+
+Student: Rohan Reddy
+-----------------------------------------------------------------
+Mathematics: 85/100  Grace: +0  Final: 85  [PASS]
+Physics: 88/100  Grace: +0  Final: 88  [PASS]
+Chemistry: 79/100  Grace: +0  Final: 79  [PASS]
+English: 92/100  Grace: +0  Final: 92  [PASS]
+Computer Science: 95/100  Grace: +0  Final: 95  [PASS]
+-----------------------------------------------------------------
+Total: 439/500  (87%)
+Grace used: 0 marks in 0 subject(s)
+Result: PASS - Distinction
+
+Student: Sneha Iyer
+-----------------------------------------------------------------
+Mathematics: 30/100  Grace: +0  Final: 30  [FAIL]
+Physics: 28/100  Grace: +0  Final: 28  [FAIL]
+Chemistry: 45/100  Grace: +0  Final: 45  [PASS]
+English: 52/100  Grace: +0  Final: 52  [PASS]
+Computer Science: 41/100  Grace: +0  Final: 41  [PASS]
+-----------------------------------------------------------------
+Total: 196/500  (39%)
+Grace used: 0 marks in 0 subject(s)
+Result: FAIL
+
+Student: Vikram Singh
+-----------------------------------------------------------------
+Mathematics: 40/100  Grace: +0  Final: 40  [PASS]
+Physics: 39/100  Grace: +1  Final: 40  [PASS]
+Chemistry: 60/100  Grace: +0  Final: 60  [PASS]
+English: 48/100  Grace: +0  Final: 48  [PASS]
+Computer Science: 70/100  Grace: +0  Final: 70  [PASS]
+-----------------------------------------------------------------
+Total: 258/500  (51%)
+Grace used: 1 marks in 1 subject(s)
+Grace subjects: Physics
+Result: PASS - Second Class
+
+=================================================================
+  END OF CASE STUDY 11
+=================================================================

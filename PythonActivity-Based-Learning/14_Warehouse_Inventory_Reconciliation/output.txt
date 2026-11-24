@@ -1,0 +1,32 @@
+=================================================================
+  CASE STUDY 14: WAREHOUSE INVENTORY RECONCILIATION
+=================================================================
+*****************************************************************
+Product         Expected  Physical  Discrepancy  Status
+-----------------------------------------------------------------
+Laptop          40        40        0            OK
+Mouse           180       175       -5           SHORTAGE
+Keyboard        30        30        0            OK
+  -> REORDER: expected 30 < reorder level 40. Order 10 more units.
+Monitor         30        30        0            OK
+Printer         2         2         0            OK
+  -> REORDER: expected 2 < reorder level 10. Order 8 more units.
+Headphones      110       115       5            EXCESS
+
+-----------------------------------------------------------------
+RECONCILIATION SUMMARY
+-----------------------------------------------------------------
+Products checked      : 6
+OK                    : 4
+Shortage              : 1
+Excess                : 1
+Net discrepancy       : 0 units
+Items needing reorder : 2
+
+Replenishment list:
+  - Keyboard: order 10 units
+  - Printer: order 8 units
+
+=================================================================
+  END OF CASE STUDY 14
+=================================================================

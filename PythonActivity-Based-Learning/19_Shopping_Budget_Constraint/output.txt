@@ -1,0 +1,38 @@
+=================================================================
+  CASE STUDY 19: MULTI-PRODUCT SHOPPING BUDGET CONSTRAINT
+=================================================================
+*****************************************************************
+Budget: Rs.3000
+-----------------------------------------------------------------
+Notebook: Rs.120 x 10 = Rs.1200
+Pen Pack: Rs.250 x 4 = Rs.1000
+Water Bottle: Rs.350 x 2 = Rs.700
+Backpack: Rs.899 x 1 = Rs.899
+Calculator: Rs.450 x 1 = Rs.450
+-----------------------------------------------------------------
+Subtotal: Rs.4249
+Discount: 10% for subtotal >= Rs.2000 = Rs.424
+Bulk discount: extra 5% (qty >= 5) = Rs.191
+Total after discount: Rs.3634
+
+OVER BUDGET by Rs.634
+Purchases must be reduced. Strategy: reduce highest-cost item first.
+-----------------------------------------------------------------
+Step 1: reduce Notebook by 1 (now 9)
+Step 2: reduce Notebook by 1 (now 8)
+Step 3: reduce Pen Pack by 1 (now 3)
+Step 4: reduce Notebook by 1 (now 7)
+Step 5: reduce Backpack by 1 (now 0)
+-----------------------------------------------------------------
+Final basket after reduction:
+  Notebook: qty 7 = Rs.840
+  Pen Pack: qty 3 = Rs.750
+  Water Bottle: qty 2 = Rs.700
+  Backpack: REMOVED
+  Calculator: qty 1 = Rs.450
+Final total (approx, after discount): Rs.2343
+Within budget: True
+
+=================================================================
+  END OF CASE STUDY 19
+=================================================================

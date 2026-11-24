@@ -1,0 +1,47 @@
+=================================================================
+  CASE STUDY 15: SMART PARKING FEE MANAGEMENT
+=================================================================
+*****************************************************************
+
+Vehicle: AP16 AB 1234  (Car)
+-----------------------------------------------------------------
+  Duration: 4 hour(s)  Rate: Rs.50/hr
+  Total fee: Rs.200
+
+Vehicle: AP16 CD 5678  (Two-Wheeler)
+-----------------------------------------------------------------
+  Overnight parking: +Rs.100 surcharge
+  Duration: 4 hour(s)  Rate: Rs.20/hr
+  Total fee: Rs.180
+
+Vehicle: AP16 EF 9012  (SUV)
+-----------------------------------------------------------------
+  Overnight parking: +Rs.100 surcharge
+  Penalty (overstay): +Rs.780
+  Duration: 50 hour(s)  Rate: Rs.70/hr
+  Total fee: Rs.2020
+
+Vehicle: AP16 GH 3456  (Car)
+-----------------------------------------------------------------
+  Duration: 1 hour(s)  Rate: Rs.50/hr
+  Total fee: Rs.50
+
+Vehicle: AP16 IJ 7890  (Car)
+-----------------------------------------------------------------
+  INVALID: hour must be between 0 and 23.
+  Fee: NOT CALCULATED (invalid record)
+
+Vehicle: AP16 KL 2345  (Two-Wheeler)
+-----------------------------------------------------------------
+  INVALID: exit time must be after entry time.
+  Fee: NOT CALCULATED (invalid record)
+
+-----------------------------------------------------------------
+PARKING SUMMARY
+-----------------------------------------------------------------
+Valid records   : 4
+Invalid records : 2
+Total collection: Rs.2450
+=================================================================
+  END OF CASE STUDY 15
+=================================================================

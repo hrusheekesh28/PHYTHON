@@ -1,0 +1,45 @@
+=================================================================
+  CASE STUDY 20: UNIVERSITY ADMISSION DECISION ENGINE
+=================================================================
+*****************************************************************
+Course: B.Tech CSE
+Min aggregate: 180/300   Min each subject: 60   Seats: 3
+-----------------------------------------------------------------
+Aarav Sharma: Agg 243  Entrance 92  -> ELIGIBLE
+Priya Patel: Agg 180  Entrance 75  -> NOT ELIGIBLE (subject below minimum)
+Rohan Reddy: Agg 263  Entrance 95  -> ELIGIBLE
+Sneha Iyer: Agg 135  Entrance 60  -> NOT ELIGIBLE (subject below minimum, aggregate below minimum)
+Vikram Singh: Agg 203  Entrance 80  -> ELIGIBLE
+Ananya Rao: Agg 243  Entrance 88  -> ELIGIBLE
+Karan Mehta: Agg 165  Entrance 70  -> NOT ELIGIBLE (subject below minimum, aggregate below minimum)
+Divya Nair: Agg 277  Entrance 98  -> ELIGIBLE
+
+-----------------------------------------------------------------
+RANKING ELIGIBLE CANDIDATES (Bubble Sort)
+Tie-breaking: 1) Aggregate  2) Entrance  3) Maths  4) Name (A-Z)
+-----------------------------------------------------------------
+Rank 1: Divya Nair  Agg: 277  Entrance: 98  Maths: 95  [SELECTED]
+Rank 2: Rohan Reddy  Agg: 263  Entrance: 95  Maths: 90  [SELECTED]
+Rank 3: Aarav Sharma  Agg: 243  Entrance: 92  Maths: 85  [SELECTED]
+Rank 4: Ananya Rao  Agg: 243  Entrance: 88  Maths: 85  [WAITLIST]
+Rank 5: Vikram Singh  Agg: 203  Entrance: 80  Maths: 70  [WAITLIST]
+
+-----------------------------------------------------------------
+Total eligible: 5 out of 8
+Seats available: 3
+
+-----------------------------------------------------------------
+Quick check for B.Tech ECE (Min agg 160, Min each 50):
+-----------------------------------------------------------------
+  Aarav Sharma -> ELIGIBLE (Agg 243)
+  Priya Patel -> ELIGIBLE (Agg 180)
+  Rohan Reddy -> ELIGIBLE (Agg 263)
+  Vikram Singh -> ELIGIBLE (Agg 203)
+  Ananya Rao -> ELIGIBLE (Agg 243)
+  Karan Mehta -> ELIGIBLE (Agg 165)
+  Divya Nair -> ELIGIBLE (Agg 277)
+ECE eligible count: 7
+
+=================================================================
+  END OF CASE STUDY 20
+=================================================================

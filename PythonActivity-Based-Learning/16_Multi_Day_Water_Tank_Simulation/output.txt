@@ -1,0 +1,31 @@
+=================================================================
+  CASE STUDY 16: MULTI-DAY WATER TANK SIMULATION
+=================================================================
+Tank capacity : 1000 litres
+Opening level : 400 litres
+Threshold     : 800 litres
+-----------------------------------------------------------------
+*****************************************************************
+Day  Inflow  Outflow  Level  Status
+-----------------------------------------------------------------
+1    300    100    600    Normal
+2    250    50    800    Normal  <-- THRESHOLD REACHED
+3    400    100    1000    OVERFLOW (wasted 100 L)
+4    200    500    700    Normal
+5    100    600    200    Normal
+6    100    900    0    SHORTAGE (unmet 600 L)
+7    500    150    350    Normal
+8    350    200    500    Normal
+
+-----------------------------------------------------------------
+SIMULATION SUMMARY
+-----------------------------------------------------------------
+Closing level              : 500 litres
+Total inflow               : 2200 litres
+Total outflow              : 2600 litres
+Overflow days              : 1 (wasted 100 L)
+Shortage days              : 1 (unmet 600 L)
+First reached 800 L on Day 2
+=================================================================
+  END OF CASE STUDY 16
+=================================================================

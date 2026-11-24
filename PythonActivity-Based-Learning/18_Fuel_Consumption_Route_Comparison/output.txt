@@ -1,0 +1,74 @@
+=================================================================
+  CASE STUDY 18: FUEL CONSUMPTION & ROUTE COMPARISON
+=================================================================
+*****************************************************************
+Journey distance: 600 km
+Reserve required: 5 litres (must remain in tank)
+-----------------------------------------------------------------
+
+Vehicle: Maruti Swift
+-----------------------------------------------------------------
+  Mileage          : 22 km/l
+  Fuel price       : Rs.105/l
+  Tank capacity    : 37 l  (usable: 32 l)
+  Range on usable  : 704 km
+  Fuel needed      : 28 litres
+  Journey cost     : Rs.2940
+  Feasible: YES
+
+Vehicle: Hyundai i20
+-----------------------------------------------------------------
+  Mileage          : 20 km/l
+  Fuel price       : Rs.105/l
+  Tank capacity    : 37 l  (usable: 32 l)
+  Range on usable  : 640 km
+  Fuel needed      : 30 litres
+  Journey cost     : Rs.3150
+  Feasible: YES
+
+Vehicle: Honda City
+-----------------------------------------------------------------
+  Mileage          : 18 km/l
+  Fuel price       : Rs.110/l
+  Tank capacity    : 40 l  (usable: 35 l)
+  Range on usable  : 630 km
+  Fuel needed      : 34 litres
+  Journey cost     : Rs.3740
+  Feasible: YES
+
+Vehicle: Toyota Innova
+-----------------------------------------------------------------
+  Mileage          : 15 km/l
+  Fuel price       : Rs.110/l
+  Tank capacity    : 55 l  (usable: 50 l)
+  Range on usable  : 750 km
+  Fuel needed      : 40 litres
+  Journey cost     : Rs.4400
+  Feasible: YES
+
+Vehicle: Maruti Eeco
+-----------------------------------------------------------------
+  Mileage          : 16 km/l
+  Fuel price       : Rs.105/l
+  Tank capacity    : 40 l  (usable: 35 l)
+  Range on usable  : 560 km
+  Fuel needed      : 38 litres
+  Journey cost     : Rs.3990
+  Note: journey exceeds usable range - would need a refuel stop
+  Feasible: NO
+
+-----------------------------------------------------------------
+COMPARISON SUMMARY
+-----------------------------------------------------------------
+Feasible vehicles: 4 out of 5
+Lowest-cost feasible option: Maruti Swift  (Rs.2940)
+
+Route comparison for Maruti Swift:
+-----------------------------------------------------------------
+  City route (50 km): 3 litres, Rs.315
+  Highway route (600 km): 28 litres, Rs.2940
+  Long trip (1200 km): 55 litres, Rs.5775
+
+=================================================================
+  END OF CASE STUDY 18
+=================================================================

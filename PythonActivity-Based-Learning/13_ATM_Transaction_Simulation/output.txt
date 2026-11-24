@@ -1,0 +1,51 @@
+=================================================================
+  CASE STUDY 13: ATM TRANSACTION SEQUENCE SIMULATION
+=================================================================
+Opening balance: Rs.50000
+Per-transaction withdrawal limit: Rs.20000
+Daily withdrawal limit: Rs.40000
+-----------------------------------------------------------------
+*****************************************************************
+
+Txn 1: D Rs.10000
+  ACCEPTED: Deposit successful. New balance: Rs.60000
+
+Txn 2: W Rs.15000
+  ACCEPTED: Withdrawal successful. New balance: Rs.45000
+
+Txn 3: W Rs.25000
+  REJECTED: exceeds per-transaction limit Rs.20000
+
+Txn 4: W Rs.5000
+  ACCEPTED: Withdrawal successful. New balance: Rs.40000
+
+Txn 5: D Rs.-2000
+  REJECTED: amount must be greater than zero.
+
+Txn 6: W Rs.45000
+  REJECTED: exceeds per-transaction limit Rs.20000
+
+Txn 7: W Rs.10000
+  ACCEPTED: Withdrawal successful. New balance: Rs.30000
+
+Txn 8: D Rs.5000
+  ACCEPTED: Deposit successful. New balance: Rs.35000
+
+Txn 9: W Rs.0
+  REJECTED: amount must be greater than zero.
+
+Txn 10: W Rs.8000
+  ACCEPTED: Withdrawal successful. New balance: Rs.27000
+
+-----------------------------------------------------------------
+TRANSACTION SUMMARY
+-----------------------------------------------------------------
+Total transactions : 10
+Accepted           : 6
+Rejected           : 4
+Total deposited    : Rs.15000
+Total withdrawn    : Rs.38000
+Closing balance    : Rs.27000
+=================================================================
+  END OF CASE STUDY 13
+=================================================================
